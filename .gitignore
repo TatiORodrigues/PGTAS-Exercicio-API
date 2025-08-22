@@ -1,0 +1,19 @@
+# Ignora o diretório de dependências do Node.js
+node_modules/
+package-lock.json
+
+# Arquivos de sistema e cache
+.bash_history
+.bash_profile
+.bash_profile.pysave
+.gitconfig
+.lesshst
+.DS_Store
+*.log
+_history/
+
+# Adicionado para ignorar arquivos de build, cache e cobertura de testes
+dist/
+build/
+.cache/
+coverage/
