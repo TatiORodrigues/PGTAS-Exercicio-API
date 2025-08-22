@@ -1,4 +1,4 @@
-# Diretórios e arquivos de dependências
+# Ignora o diretório de dependências do Node.js
 node_modules/
 package-lock.json
 
@@ -11,3 +11,9 @@ package-lock.json
 .DS_Store
 *.log
 _history/
+
+# Adicionado para ignorar arquivos de build, cache e cobertura de testes
+dist/
+build/
+.cache/
+coverage/
