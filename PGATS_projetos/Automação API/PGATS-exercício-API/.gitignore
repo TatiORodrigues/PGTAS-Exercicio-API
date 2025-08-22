@@ -1,0 +1,13 @@
+# Diretórios e arquivos de dependências
+node_modules/
+package-lock.json
+
+# Arquivos de sistema e cache
+.bash_history
+.bash_profile
+.bash_profile.pysave
+.gitconfig
+.lesshst
+.DS_Store
+*.log
+_history/
